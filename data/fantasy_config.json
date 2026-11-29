@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T05:01:13.234Z",
+  "fetchedAt": "2026-11-29T05:01:38.989Z",
   "raw": {
     "Data": {
       "config": {
@@ -1237,19 +1237,19 @@
       ],
       "constraints": {
         "GamedayId": 22,
-        "MatchdayId": 49,
+        "MatchdayId": 50,
         "PhaseId": 1,
         "MaxTeamValue": 100,
         "DeadlineDate": "11/27/2026 00:00:00",
         "ActiveTour": 0,
         "GMCSubScenario": "TR_PRE",
         "FixtureUpdateFlag": 0,
-        "LPTourGamedayId": 21,
+        "LPTourGamedayId": 22,
         "ARRGamedayId": [
           22
         ],
         "TREndGamedayId": 22,
-        "IsLateOnboard": 0,
+        "IsLateOnboard": 1,
         "IsActiveForNewUser": 1,
         "ShowRaceweekTab": 1,
         "ShowAnnouncementCard": 0,
@@ -1262,9 +1262,9 @@
       "RetVal": 1,
       "Success": true,
       "Timestamp": {
-        "UTCTime": "11/22/2026 12:11:37 PM",
-        "ISTTime": "11/22/2026 5:41:37 PM",
-        "CESTTime": "11/22/2026 1:11:37 PM"
+        "UTCTime": "11/28/2026 10:52:22 PM",
+        "ISTTime": "11/29/2026 4:22:22 AM",
+        "CESTTime": "11/28/2026 11:52:22 PM"
       },
       "StatusCode": 200,
       "Maintenance": ""
