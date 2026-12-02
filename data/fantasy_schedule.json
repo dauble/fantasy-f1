@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T05:01:58.961Z",
+  "fetchedAt": "2026-12-02T05:01:33.503Z",
   "races": [
     {
       "round": 1,
@@ -5283,9 +5283,9 @@
       "RetVal": 1,
       "Success": true,
       "Timestamp": {
-        "UTCTime": "11/29/2026 10:37:08 PM",
-        "ISTTime": "11/30/2026 4:07:08 AM",
-        "CESTTime": "11/29/2026 11:37:08 PM"
+        "UTCTime": "12/1/2026 12:10:34 PM",
+        "ISTTime": "12/1/2026 5:40:34 PM",
+        "CESTTime": "12/1/2026 1:10:34 PM"
       },
       "StatusCode": 200,
       "Maintenance": ""
