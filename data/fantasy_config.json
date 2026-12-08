@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T05:01:38.669Z",
+  "fetchedAt": "2026-12-08T05:01:20.369Z",
   "raw": {
     "Data": {
       "config": {
@@ -1262,9 +1262,9 @@
       "RetVal": 1,
       "Success": true,
       "Timestamp": {
-        "UTCTime": "12/6/2026 11:54:12 PM",
-        "ISTTime": "12/7/2026 5:24:12 AM",
-        "CESTTime": "12/7/2026 12:54:12 AM"
+        "UTCTime": "12/7/2026 10:42:14 AM",
+        "ISTTime": "12/7/2026 4:12:14 PM",
+        "CESTTime": "12/7/2026 11:42:14 AM"
       },
       "StatusCode": 200,
       "Maintenance": "0"
