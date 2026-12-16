@@ -1,8 +1,9 @@
 {
-  "fetchedAt": "2026-12-15T05:01:49.131Z",
+  "fetchedAt": "2026-12-16T05:01:13.215Z",
   "raw": {
     "Data": {
       "config": {
+        "whereami": "https://fantasy.formula1.com/v2/whereami",
         "tourId": 4,
         "predictorGameEnabled": true,
         "maintenanceModeReloadCta": true,
@@ -1262,9 +1263,9 @@
       "RetVal": 1,
       "Success": true,
       "Timestamp": {
-        "UTCTime": "12/7/2026 10:42:14 AM",
-        "ISTTime": "12/7/2026 4:12:14 PM",
-        "CESTTime": "12/7/2026 11:42:14 AM"
+        "UTCTime": "12/15/2026 9:10:07 AM",
+        "ISTTime": "12/15/2026 2:40:07 PM",
+        "CESTTime": "12/15/2026 10:10:07 AM"
       },
       "StatusCode": 200,
       "Maintenance": "0"
